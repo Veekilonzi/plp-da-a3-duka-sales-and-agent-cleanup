@@ -66,3 +66,7 @@ This engagement focused on cleaning mobile money transaction records and joining
 ## Data Privacy
 
 The project considers data quality, responsible handling of financial records and the Kenya Data Protection Act, 2019.
+
+# plp-da-a3-duka-sales-and-agent-cleanup
+
+Week 3 Data Analysis assignment: Duka sales exploration and mobile money agent data cleaning.
